@@ -1,0 +1,5 @@
+print("Welcome to world of programing")
+print(7)
+print("hello python\n")
+print("Krishdev",7)
+print("Welcome to",end="*")
